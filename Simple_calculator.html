@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+	<style>
+	body{
+	   font-family: Arial, sans-serif;
+	}
+	.calculator {
+            width: 500px;
+			margin: 50px auto;
+            padding: 20px;
+            border: 3px solid #ccc;
+            border-radius: 10px;
+        }
+	label {
+            display: block;
+            margin-bottom: 10px;
+			}
+	input[type="number"] {
+            width: 80%;
+            height: 60px;
+            border: 2px solid #ccc;
+        }
+	button {
+            width: 80%;
+            height: 60px;
+            background-color: #4CAF50;
+            color: #fff;
+            cursor: pointer;
+        }
+	button:hover {
+            background-color: #3e8e41;
+	#output {
+           margin-top: 20px;
+           font-weight: bold;
+        }
+	</style
+	</head>
+<body>
+    <div class="calculator">
+        <h2>Calculator</h2>
+        <label for="num1">Number1:</label><br>
+        <input type="number" id="num1" value="2"><br><br>
+        <label for="num2">Number2:</label><br>
+        <input type="number" id="num2" value="3"><br><br>
+        <button onclick="calculate()">send</button><br><br>
+        <div id="output">Output: <span id="result">23</span></div>
+    </div>
+
+    <script>
+        function calculate() {
+            const num1 = document.getElementById('num1').value;
+            const num2 = document.getElementById('num2').value;
+            const result = num1 + num2; // Concatenation occurs here because both values are strings
+            document.getElementById('result').innerText = result;
+        }
+    </script>
+</body>
+</html>
